@@ -7,6 +7,7 @@ Date: 2026-12-08
 - Built an installable ARM64 APK with .NET SDK 10.0.405, MAUI Android workload 10.0.0, Android API 36 and JDK 25.
 - `aapt dump badging` reports package `org.pkhex.android`, version `0.1.0-preview.1`, minimum Android API 21 and native ABI `arm64-v8a`.
 - `apksigner verify` accepted the APK signature (v1/v2/v3).
+- The GitHub Actions workflow is present on `android-development`; GitHub created a failed push run without starting any jobs or providing logs. The same commit's APK was built and verified locally and is the binary attached to the pre-release.
 - Installed and launched that ARM64 APK on an Android API 36 x86_64 emulator with ARM64 translation; the app process stayed alive and no app crash appeared in logcat.
 - On the emulator, opened the repository's `Tests/PKHeX.Core.Tests/TestData/SM Project 802.main` via the Android file picker. PKHeX.Core identified Moon, Gen 7, 32 boxes with 30 slots each, and the UI rendered loaded Pokémon and sprites.
 - Opened the selected Guzzlord in the editor, changed its nickname to `QAmon`, applied the change to its box slot, exported a new save through the Android document picker, reopened that file, and confirmed the nickname persisted.

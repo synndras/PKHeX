@@ -25,7 +25,7 @@ Experimental Android build. This preview is intended for testing with personal s
 
 ## Install
 
-Download the ARM64 APK artifact from the `Android preview APK` GitHub Actions run, enable installation for the download app when Android asks, and install it. Open a decrypted save exported by a compatible save manager. Use **Guardar** to export a new `_edited` file; the input file remains untouched.
+Download `PKHeX-Android-0.1.0-preview.1-arm64.apk` from this GitHub pre-release, enable installation for the download app when Android asks, and install it. Open a decrypted save exported by a compatible save manager. Use **Guardar** to export a new `_edited` file; the input file remains untouched.
 
 ## Build locally
 
