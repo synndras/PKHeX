@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PKHeX.Android.MainPage"
+             BackgroundColor="#101820"
+             Shell.NavBarIsVisible="False">
+    <Grid RowDefinitions="Auto,*,Auto" Padding="16,12,16,8" RowSpacing="10">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+            <VerticalStackLayout Spacing="1" VerticalOptions="Center">
+                <Label Text="PKHeX Mobile" FontSize="21" FontAttributes="Bold" TextColor="#EDF4F7" />
+                <Label x:Name="SaveSummary" Text="Abre una partida para empezar" FontSize="12" TextColor="#9EAFBC" LineBreakMode="TailTruncation" />
+            </VerticalStackLayout>
+            <Button Grid.Column="1" Text="Abrir" Clicked="OpenClicked" BackgroundColor="#263641" TextColor="#EDF4F7" />
+            <Button Grid.Column="2" Text="Guardar" Clicked="SaveClicked" IsEnabled="False" x:Name="SaveButton" BackgroundColor="#334653" TextColor="#A5B5C0" />
+        </Grid>
+        <ContentView Grid.Row="1" x:Name="PageHost" />
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*,*" ColumnSpacing="4">
+            <Button Text="Inicio" Clicked="HomeClicked" BackgroundColor="#1C2934" TextColor="#A5B5C0" FontSize="11" Padding="2,4" CornerRadius="10" HeightRequest="48" />
+            <Button Grid.Column="1" Text="Cajas" Clicked="BoxesClicked" BackgroundColor="#1C2934" TextColor="#A5B5C0" FontSize="11" Padding="2,4" CornerRadius="10" HeightRequest="48" />
+            <Button Grid.Column="2" Text="Editor" Clicked="EditorClicked" BackgroundColor="#1C2934" TextColor="#A5B5C0" FontSize="11" Padding="2,4" CornerRadius="10" HeightRequest="48" />
+            <Button Grid.Column="3" Text="Herramientas" Clicked="ToolsClicked" BackgroundColor="#1C2934" TextColor="#A5B5C0" FontSize="9" Padding="1,4" CornerRadius="10" HeightRequest="48" />
+            <Button Grid.Column="4" Text="Ajustes" Clicked="SettingsClicked" BackgroundColor="#1C2934" TextColor="#A5B5C0" FontSize="11" Padding="2,4" CornerRadius="10" HeightRequest="48" />
+        </Grid>
+    </Grid>
+</ContentPage>
